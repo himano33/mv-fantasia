@@ -553,3 +553,56 @@ h2 {
   width: 17px;
   height: 17px;
 }
+
+
+/* 共有カードの制作情報を2列にする */
+.share-production-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 16px;
+  width: 100%;
+  margin-top: 28px;
+}
+
+.share-item {
+  min-width: 0;
+  padding: 8px 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.share-item p {
+  margin: 0 0 10px;
+  font-size: 0.85em;
+}
+
+.share-item h2 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 1.05em;
+  line-height: 1.5;
+}
+
+.share-climax {
+  grid-column: 1 / -1;
+}
+
+
+/* メンバー一覧を2列にする */
+.share-members {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 12px;
+  width: 100%;
+  margin: 12px auto 20px;
+}
+
+.share-members p {
+  margin: 0;
+  text-align: center;
+  overflow-wrap: anywhere;
+  font-size: 0.95em;
+}
+

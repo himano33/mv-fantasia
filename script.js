@@ -1196,6 +1196,7 @@ function showClimaxResult() {
   `;
 }
 
+
 function showFinalResult() {
   const performer = document.getElementById("performer");
 
@@ -1231,8 +1232,8 @@ function showFinalResult() {
   }).join("");
 
   const unitDisplay = selectedCharacters.length > 0
-  ? (selectedCustomUnitName || "CUSTOM MEMBERS")
-  : selectedUnitNames.join(" ＆ ");
+    ? (selectedCustomUnitName || "CUSTOM MEMBERS")
+    : selectedUnitNames.join(" ＆ ");
 
   performer.innerHTML = `
     <p class="eyebrow">MV FANTASIA</p>
@@ -1255,24 +1256,38 @@ function showFinalResult() {
       <h2>${unitDisplay}</h2>
 
       <p>MEMBERS</p>
-      <div>${memberList}</div>
+      <div class="share-members">${memberList}</div>
 
       <div class="share-divider"></div>
 
-      <p>COSTUME</p>
-      <h2>${selectedCostume}</h2>
+      <div class="share-production-grid">
 
-      <p>STAGE</p>
-      <h2>${selectedStage}</h2>
+        <div class="share-item">
+          <p>COSTUME</p>
+          <h2>${selectedCostume}</h2>
+        </div>
 
-      <p>LIGHTING</p>
-      <h2>${selectedLighting}</h2>
+        <div class="share-item">
+          <p>STAGE</p>
+          <h2>${selectedStage}</h2>
+        </div>
 
-      <p>EFFECT</p>
-      <h2>${selectedEffect}</h2>
+        <div class="share-item">
+          <p>LIGHTING</p>
+          <h2>${selectedLighting}</h2>
+        </div>
 
-      <p>CLIMAX</p>
-      <h2>${selectedClimax}</h2>
+        <div class="share-item">
+          <p>EFFECT</p>
+          <h2>${selectedEffect}</h2>
+        </div>
+
+        <div class="share-item share-climax">
+          <p>CLIMAX</p>
+          <h2>${selectedClimax}</h2>
+        </div>
+
+      </div>
 
       <p class="share-footer">UNOFFICIAL FAN PROJECT</p>
     </div>
@@ -1288,6 +1303,7 @@ function showFinalResult() {
     </div>
   `;
 }
+
 
 function downloadShareCard() {
   const shareCard = document.getElementById("shareCard");
