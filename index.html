@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MV FANTASIA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo" onclick="goHome(); return false;">MV FANTASIA</a>
+    <span class="unofficial">UNOFFICIAL FAN PROJECT</span>
+  </header>
+
+  <main>
+    <!-- トップページ -->
+    <section id="home" class="hero">
+      <p class="eyebrow">CREATE YOUR OWN IMAGINARY MV</p>
+
+      <h1>あなたなら、<br>どんなMVを創る？</h1>
+
+      <p class="description">
+        キャラクター、楽曲、衣装、演出。<br>
+        あなたの想像から、特別なMVを生み出そう。
+      </p>
+
+      <div class="menu">
+        <button class="menu-button" onclick="showMode('random')">
+          <span class="button-number">01</span>
+          <span>
+            <strong>RANDOM PRODUCE</strong>
+            <small>すべてをランダムにプロデュース</small>
+          </span>
+          <span class="arrow">→</span>
+        </button>
+
+        <button class="menu-button" onclick="showMode('custom')">
+          <span class="button-number">02</span>
+          <span>
+            <strong>CUSTOM PRODUCE</strong>
+            <small>好きな条件を選んでプロデュース</small>
+          </span>
+          <span class="arrow">→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 出演者選択ページ -->
+    <section id="performer" class="hero hidden">
+      <p class="eyebrow">PERFORMER SELECT</p>
+      <h1>出演者を選ぼう</h1>
+
+      <p class="description">
+        MVに出演させたいユニットやキャラクターを選択してね。
+      </p>
+
+      <h2>選択方法</h2>
+
+      <div class="menu">
+        <button class="menu-button" onclick="selectType('unit')">
+          <strong>UNIT SELECT</strong>
+          <small>既存ユニットから選ぶ（最大2組）</small>
+        </button>
+
+        <button class="menu-button" onclick="selectType('character')">
+          <strong>CHARACTER SELECT</strong>
+          <small>キャラクターを個別に選ぶ（最大9人）</small>
+        </button>
+      </div>
+
+      <button class="back-button" onclick="goHome()">← 戻る</button>
+    </section>
+
+    <p id="message" class="message">
+      YOUR IMAGINATION MAKES THE STAGE.
+    </p>
+  </main>
+
+  <footer>
+    <p>MV FANTASIA</p>
+    <small>非公式のファンメイド企画です。公式とは一切関係ありません。</small>
+  </footer>
+
+  <script src="data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
